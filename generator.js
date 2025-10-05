@@ -191,6 +191,6 @@ export function generateArtifact(lastType) {
     case "Social Echo": return se();
     case "Lost Record": return lr();
     default: return hf();
+  }
 }
 /* ...existing code... */
-
